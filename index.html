@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>eBook Instagram Faceless 2025</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0; padding: 0;
+      background: #fafafa;
+      color: #222;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background: #0077cc;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      margin: 0 0 10px 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+    }
+    main {
+      flex-grow: 1;
+      max-width: 700px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    main h2 {
+      color: #0077cc;
+    }
+    main ul {
+      margin-left: 20px;
+      margin-bottom: 30px;
+    }
+    main ul li {
+      margin-bottom: 10px;
+      font-size: 1.1em;
+    }
+    #paypal-button-container {
+      margin-top: 20px;
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0077cc;
+      color: white;
+      font-size: 0.9em;
+    }
+    a {
+      color: #005fa3;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>10 Strategie Facili per Crescere su Instagram nel 2025</h1>
+  <p>Senza Mostrare la Faccia e senza Stress</p>
+</header>
+
+<main>
+  <h2>Cosa troverai in questo ebook:</h2>
+  <ul>
+    <li>✅ Come creare contenuti senza mostrarti</li>
+    <li>✅ Strategie testate e facili da applicare</li>
+    <li>✅ Idee per aumentare follower e interazioni</li>
+    <li>✅ Consigli per usare strumenti gratuiti come Canva</li>
+    <li>✅ Tattiche per collaborare senza uscire dalla comfort zone</li>
+  </ul>
+  <p>Prezzo speciale lancio: <strong>9,90€</strong></p>
+
+  <div id="paypal-button-container"></div>
+</main>
+
+<footer>
+  © 2025 Instagram Faceless eBook | <a href="#">Termini & Privacy</a>
+</footer>
+
+<script src="https://www.paypal.com/sdk/js?client-id=sb&currency=EUR"></script>
+<script>
+  paypal.Buttons({
+    createOrder: function(data, actions) {
+      return actions.order.create({
+        purchase_units: [{
+          amount: { value: '9.90' }
+        }]
+      });
+    },
+    onApprove: function(data, actions) {
+      return actions.order.capture().then(function(details) {
+        alert('Grazie per il tuo acquisto, ' + details.payer.name.given_name + '!');
+        // Cambia il link qui con il tuo file PDF reale
+        window.location.href = "https://example.com/ebook-instagram-faceless.pdf";
+      });
+    }
+  }).render('#paypal-button-container');
+</script>
+
+</body>
+</html>
